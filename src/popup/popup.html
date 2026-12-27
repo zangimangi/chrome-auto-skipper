@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chrome Auto Skipper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Chrome Auto Skipper</h1>
+      <section>
+        <h2>YouTube</h2>
+        <label class="setting" for="enabled">
+          <span>自動スキップ</span>
+          <input id="enabled" type="checkbox" role="switch" />
+        </label>
+        <label class="setting" for="nextVideoEnabled">
+          <span>終了時に次の動画へ進む</span>
+          <input id="nextVideoEnabled" type="checkbox" role="switch" />
+        </label>
+      </section>
+      <section>
+        <h2>配信サービス</h2>
+        <label class="setting" for="skipIntroEnabled">
+          <span>イントロをスキップ</span>
+          <input id="skipIntroEnabled" type="checkbox" role="switch" />
+        </label>
+        <label class="setting" for="nextEpisodeEnabled">
+          <span>次の話へ進む</span>
+          <input id="nextEpisodeEnabled" type="checkbox" role="switch" />
+        </label>
+      </section>
+      <p id="status" role="status">設定を読み込み中…</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
